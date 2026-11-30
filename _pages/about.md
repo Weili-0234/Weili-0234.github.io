@@ -9,8 +9,6 @@ profile:
   align: right
   image: weili_pic_34.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:weilixu2@illinois.edu">Email</a> | <a href="https://github.com/Weili-0234">GitHub</a> </p>
   # <p>123 your address street</p>
   # <p>Your City, State 12345</p>
 
