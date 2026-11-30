@@ -34,14 +34,9 @@ I am a senior undergraduate in Computer Engineering, currently pursuing a dual d
 
 I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on LLM inference infrastructure for agentic workloads.
 
-My recent work includes [Evolving Infra](https://inference-rsi.com/), on agent-adaptive LLM serving; [FlashStates](https://flashstates.ai/), on hybrid state management for agentic inference; and [QATFactory](https://weilixu.com/QATFactory-web/), on deployment-aligned quantization-aware training and distillation.
+My research began in **efficient ML** and has since expanded to **agentic systems**.
 
-I'm interested in various aspects of machine learning and computer systems: 
-- Efficient sequence modeling algorithms with hardware-aware implementation
-- Heterogeneous runtime optimization for agentic workloads
-- Long-context modeling for multi-modal (text, video, audio, etc.) applications
-
-My journey into MLSys research began with AuroraLong, a hybrid multimodal LLM I built that unlocked hour long video understanding on consumer GPUs, which lead to a first-author paper accepted at ICCV 2025. This steered my focus toward [**system-driven modeling**](https://x.com/Xinyu2ML/status/2013045386336682468?s=20), where we co-design architecture and infrastructure to bridge the gap between fantastic algorithms and the rapid [**iteration**](https://x.com/alphato_o/status/2014023822408819179?s=20) that scales them.
+My research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies abstractions for agentic LLM inference scheduling. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) investigates how hybrid attention architectures reshape memory management in agentic inference systems.
 
 <!-- TODO: state my research interests -->
 
