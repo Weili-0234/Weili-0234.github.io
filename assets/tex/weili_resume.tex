@@ -160,14 +160,14 @@ The~\eq~sign denotes equal contribution. The~\lead~sign denotes project lead.
 
 \endgroup
 \section*{Research Adoption and Open Source}
-\begingroup\raggedright
-\begin{itemize}[leftmargin=0pt,label={},itemsep=3pt,parsep=0pt,topsep=0pt]
-\item \textbf{ThunderAgent}~\repostars{500+}: Integrated into \adoptionlink{https://docs.nvidia.com/dynamo/agents/thunder-agent-program-scheduler}{NVIDIA Dynamo}~\repostars{8.5k+}, with training recipes in \adoptionlink{https://github.com/skyrl-project/SkyRL/blob/main/examples/train/thunder_agent/README.md}{AnyScale~SkyRL}~\repostars{2.5k+} and \adoptionlink{https://github.com/verl-project/verl-recipe/blob/main/dynamo/THUNDERAGENT_VLLM024.md}{ByteDance~verl}~\repostars{24k+}; used in \adoptionlink{https://www.together.ai/blog/thunderagent}{Together~AI}'s production stack.
-\item {\spaceskip=0.8\fontdimen2\font\relax\textls[-25]{\textbf{FlashStates}~\repostars{300+}: Adopted in \adoptionlink{https://github.com/sgl-project/sglang/pull/50122}{SGLang}~\repostars{39k+} and \adoptionlink{https://github.com/dphnAI/sonar/releases/tag/v0.26.0}{Sonar}~\repostars{2k+}; upstreaming to \adoptionlink{https://github.com/vllm-project/vllm/issues/68762}{vLLM}~\repostars{97k+}.}\par}
-\item {\lsstyle \adoptionlink{https://github.com/NVIDIA/cutile-python}{NVIDIA cuTile DSL}~\repostars{2.2k+}: Contributed \adoptionlink{https://github.com/NVIDIA/TileGym/pull/46}{SwiGLU}, \adoptionlink{https://github.com/NVIDIA/TileGym/pull/49}{FlashAttention}, and \adoptionlink{https://github.com/NVIDIA/TileGym/pull/91}{DSA} kernels.\par}
-\end{itemize}
+\begingroup
+\renewcommand{\adoptionlink}[2]{\href{#1}{\textcolor{linkpink}{#2}}}
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+\textbf{ThunderAgent}~\repostars{500+} & Adopted by \adoptionlink{https://docs.nvidia.com/dynamo/agents/thunder-agent-program-scheduler}{NVIDIA Dynamo}~\repostars{8.5k+}, \adoptionlink{https://github.com/skyrl-project/SkyRL/blob/main/examples/train/thunder_agent/README.md}{AnyScale~SkyRL}~\repostars{2.5k+} and \adoptionlink{https://github.com/verl-project/verl-recipe/blob/main/dynamo/THUNDERAGENT_VLLM024.md}{ByteDance~verl}~\repostars{24k+}; used in \adoptionlink{https://www.together.ai/blog/thunderagent}{Together~AI}'s production stack.\\[3pt]
+\textbf{FlashStates}~\repostars{350+} & Adopted in \adoptionlink{https://github.com/sgl-project/sglang/pull/50122}{SGLang}~\repostars{39k+}; upstreaming to \adoptionlink{https://github.com/vllm-project/vllm/issues/68762}{vLLM}~\repostars{97k+}.\\[3pt]
+\textbf{NVIDIA cuTile}~\repostars{2.2k+} & Contributed \adoptionlink{https://github.com/NVIDIA/TileGym/pull/46}{SwiGLU}, \adoptionlink{https://github.com/NVIDIA/TileGym/pull/49}{FlashAttention}, and \adoptionlink{https://github.com/NVIDIA/TileGym/pull/91}{DSA} kernels in cuTile DSL.
+\end{tabularx}
 \endgroup
-
 \section*{Honors and Awards}
 \begin{tabularx}{\textwidth}{@{}Xr@{}}
 \multicolumn{2}{@{}l@{}}{\makebox[\textwidth][l]{\textbf{Outstanding Paper Award}, ICCV Knowledge-Intensive Multimodal Reasoning Workshop\hfill 2025}}\\[2pt]
