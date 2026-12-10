@@ -32,7 +32,7 @@ I am a senior undergraduate in Computer Engineering, currently pursuing a dual d
 
 I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on efficient and scalable agentic systems.
 
-I started research in **efficient foundation models** and have since expanded to **agentic systems**.
+I started research in **efficient foundation models** and have expanded to **agentic systems**.
 
 My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies the system abstraction for agentic workflows. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive compute infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) rethinks memory management for diverse model architectures.
 
