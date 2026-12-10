@@ -38,7 +38,7 @@ My recent research on **agentic systems** began with [ThunderAgent](https://thun
 
 I also enjoy understanding how compute and memory shape the quality-efficiency tradeoff through model architectures in [AuroraLong](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf), inference-time scaling in [Video-MMLU](https://enxinsong.com/Video-MMLU-web/), and training recipes in [QATFactory](https://github.com/QATFactory/QATFactory).
 
-I envision systems built for, and optimized by AI agents that autonomously navigate such system design tradeoffs and discover optimizations that push the quality–efficiency Pareto frontier outward.
+I envision systems built for, and optimized by AI agents that autonomously navigate such system design tradeoffs and discover optimizations that push the Pareto frontier outward in such tradeoffs.
 
 <!-- TODO: state my research interests -->
 
