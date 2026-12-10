@@ -36,7 +36,7 @@ I started my research in **efficient ML** and have since expanded to **agentic s
 
 My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies the system abstraction for agentic LLM workloads. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive compute infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) rethinks memory management for diverse model architectures.
 
-I also enjoy understanding how compute and memory shape the quality-efficiency tradeoff through model architectures in AuroraLong, inference-time scaling in Video-MMLU, and training recipes in QATFactory.
+I also enjoy understanding how compute and memory shape the quality-efficiency tradeoff through model architectures in [AuroraLong](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf), inference-time scaling in [Video-MMLU](https://enxinsong.com/Video-MMLU-web/), and training recipes in [QATFactory](https://github.com/QATFactory/QATFactory).
 
 I envision systems built for, and optimized by AI agents that autonomously navigate such system design tradeoffs and discover optimizations that push the quality–efficiency Pareto frontier outward.
 
