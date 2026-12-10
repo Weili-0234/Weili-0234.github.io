@@ -34,7 +34,7 @@ I was a Research Intern at [Together AI](https://www.together.ai/), advised by [
 
 I started my research in **efficient ML** and have since expanded to **agentic systems**.
 
-My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies the system abstraction for agentic LLM workloads. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive compute infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) rethinks memory management in agentic inference systems to better support diverse model architectures.
+My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies the system abstraction for agentic LLM workloads. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive compute infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) rethinks memory management for diverse model architectures.
 
 <!-- TODO: state my research interests -->
 
