@@ -51,7 +51,7 @@
 
 \newcommand{\link}[2]{\textcolor{black}{\href{#1}{\textbf{#2}}}}
 
-\newcommand{\paper}[7]{\item[{[#2]}]\hypertarget{pub:#2}{}#3\par{\normalfont #4}\par#5, #6\par\adoptionlink{#1}{Paper Link} / \adoptionlink{#7}{GitHub Link}}
+\newcommand{\paper}[7]{\item[{[#2]}]\hypertarget{pub:#2}{}#3\par\vspace{2pt}{\normalfont #4\par}\vspace{1pt}{\color{black!90}#5, #6\quad\adoptionlink{#1}{Paper} / \adoptionlink{#7}{Code}\par}}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -65,93 +65,93 @@
 \newenvironment{cvtable}{\par\noindent\begin{tabular}{@{}>{\raggedleft\arraybackslash}p{3.7cm}@{\hspace{1.2em}}!{\textcolor{lightgray}{\vrule width 0.5pt}}@{\hspace{1.2em}}>{\raggedright\arraybackslash}p{12.0cm}@{}}}{\end{tabular}\par}
 \usepackage[protrusion=false,expansion=false,tracking=true]{microtype}\SetTracking{encoding=*}{-10}
 \newcommand{\repostars}[1]{\mbox{\small\color{black!60}(#1 stars)}}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 \begin{document}
 \begin{center}
     \Large{\textbf{\textsc{Weili Xu}}}
 \end{center}
 \vspace{-18pt}
-\noindent\rule{\textwidth}{0.4pt}
-\vspace{0.5em}
-\noindent
-\begin{minipage}[t]{0.45\textwidth}
-\setlength{\baselineskip}{1.25\baselineskip}
-\faHome~\textcolor{linkpink}{\href{https://weilixu.com/}{Homepage}}\\
-\faGoogle~\textcolor{linkpink}{\href{https://scholar.google.com/citations?user=gDqEGEUAAAAJ}{Google Scholar}}\\
-\faGithub~\textcolor{linkpink}{\href{https://github.com/Weili-0234}{github.com/Weili-0234}}\\
-\faTwitter~\textcolor{linkpink}{\href{https://x.com/_weilix/}{x.com/\_weilix}}\\
-\faLinkedin~\textcolor{linkpink}{\href{https://www.linkedin.com/in/weili-xu/}{linkedin.com/in/weili-xu}}
-\end{minipage}%
-\hfill\begin{minipage}[t]{0.55\textwidth}
-\raggedleft
-\href{mailto:weilixu2@illinois.edu}{weilixu2@illinois.edu}\\
-Dept. of Electrical \& Computer Engineering\\
-University of Illinois Urbana-Champaign\\
-306 N. Wright St., MC 702\\
-Urbana, IL 61801\\
-United States
-\end{minipage}
+\noindent\rule{\textwidth}{0.4pt}\par
+\vspace{3pt}
+{\centering\small
+\faEnvelope~\textcolor{linkpink}{\href{mailto:weilixu2@illinois.edu}{weilixu2@illinois.edu}}\enspace
+\faHome~\textcolor{linkpink}{\href{https://weilixu.com/}{Homepage}}\enspace
+\faGoogle~\textcolor{linkpink}{\href{https://scholar.google.com/citations?user=gDqEGEUAAAAJ}{Google Scholar (100+ citations)}}\enspace
+\faGithub~\textcolor{linkpink}{\href{https://github.com/Weili-0234}{GitHub}}\enspace
+\faTwitter~\textcolor{linkpink}{\href{https://x.com/_weilix/}{X}}\enspace
+\faLinkedin~\textcolor{linkpink}{\href{https://www.linkedin.com/in/weili-xu/}{LinkedIn}}\par}
+\vspace{2pt}
 
 \section*{Research Overview}
-My research spans \textbf{efficient ML} and \textbf{agentic systems}.
+My research spans \textbf{efficient ML} and \textbf{agentic systems}. My systems run in production and widely used open-source frameworks, where real-world problems, constraints, and feedback inform my research.
 \begin{itemize}[leftmargin=1.3em,itemsep=4pt,parsep=0pt,topsep=5pt]\raggedright
-\item \textbf{Efficient ML:} Understanding how compute and memory shape the tradeoff between model quality and efficiency through model architectures \textcolor{linkpink}{\href{https://arxiv.org/abs/2507.02591}{[5]}}, inference-time scaling \textcolor{linkpink}{\href{https://enxinsong.com/Video-MMLU-web/}{[6]}}, and training recipes \textcolor{linkpink}{\href{https://weilixu.com/QATFactory-web/}{[3]}}.
+\item \textbf{Efficient ML:} Understanding how compute and memory shape the tradeoff between model quality and efficiency through model architectures \textcolor{linkpink}{\href{https://arxiv.org/abs/2507.02591}{[5]}}, training recipes \textcolor{linkpink}{\href{https://weilixu.com/QATFactory-web/}{[3]}}, and inference-time scaling \textcolor{linkpink}{\href{https://enxinsong.com/Video-MMLU-web/}{[6]}}.
 \item {\spaceskip=0.85\fontdimen2\font\relax\textls[-25]{\textbf{Agentic Systems:} Designing systems that adapt compute allocation and memory management to dynamic agent workloads \textcolor{linkpink}{\href{https://inference-rsi.com/}{[1]}} and evolving model architectures \textcolor{linkpink}{\href{https://flashstates.ai/}{[2]}} through a unified workload abstraction \textcolor{linkpink}{\href{https://thunderagent.ai/}{[4]}}.}\par}
 \end{itemize}
-\sepspace
 \section*{Education}
 \begin{cvtable}
-\raggedleft \textbf{B.S.} & \textbf{University of Illinois Urbana-Champaign}\\[2pt]
-\raggedleft Aug. 2023 -- Present & Computer Engineering; GPA: 3.98/4.00\\
-&\\[-5pt]
-\raggedleft \textbf{B.S.} & \textbf{Zhejiang University}\\[2pt]
+\raggedleft \textbf{B.S.} & \textbf{University of Illinois Urbana-Champaign}\\[1pt]
+\raggedleft Aug. 2023 -- Present & Computer Engineering; GPA: 3.98/4.00\\[3pt]
+\raggedleft \textbf{B.S.} & \textbf{Zhejiang University} (dual degree program)\\[1pt]
 \raggedleft Aug. 2023 -- Present & Computer Engineering; GPA: 4.17/4.30\\
 \end{cvtable}
-
-\sepspace
-\section*{Employment and Research}
+\section*{Research and Industry Experience}
+\newcommand{\pubref}[2]{\textcolor{linkpink}{\href{#1}{[#2]}}}
+\newcommand{\cvbullets}[1]{\begin{itemize}[leftmargin=1.3em,itemsep=1pt,parsep=0pt,topsep=2pt]\raggedright #1\end{itemize}}
 \begingroup\setlength{\parindent}{0pt}
 \begin{cvtable}
-\textbf{Research Intern}\par May -- Sep. 2026 & {\setlength{\baselineskip}{15.5pt}\textbf{Together AI}\newline Working on Agentic Inference Systems; received full-time return offer.\newline {\color{black!60}Mentor: \adoptionlink{https://arorasimran.com/}{\mentorname{Simran Arora}}, \adoptionlink{https://www.chenfengx.com/}{\mentorname{Chenfeng Xu}}}\par}\\
-\end{cvtable}\par\vspace{12pt}
+\textbf{Research Intern}\par May -- Sep. 2026 & \textbf{Together AI}\newline Working on Agentic Inference Systems; received full-time return offer.\newline {\color{black!60}Mentors: \adoptionlink{https://arorasimran.com/}{\mentorname{Simran Arora}}, \adoptionlink{https://www.chenfengx.com/}{\mentorname{Chenfeng Xu}}}\\
+\end{cvtable}
+\cvbullets{
+\item Deployed ThunderAgent \pubref{https://thunderagent.ai/}{4} and built ThunderAgent v2 from production feedback; featured in Together AI\textquoteright s \textcolor{linkpink}{\href{https://www.together.ai/blog/thunderagent}{ThunderAgent research blog}}, \textcolor{linkpink}{\href{https://www.together.ai/blog/ai-native-conf-research-and-product-announcements}{AI Native Conf}}, and \textcolor{linkpink}{\href{https://www.together.ai/polymorphic-inference}{Polymorphic Inference}}.
+\item Co-first authored FlashStates \pubref{https://flashstates.ai/}{2} (MLSys 2027, under review), an agentic inference system with flexible prefix cache management for hybrid attention models; adopted in SGLang.
+\item Core developer of QATFactory \pubref{https://weilixu.com/QATFactory-web/}{3}, an open-source quantization-aware LLM training framework.
+}\par\vspace{4pt}
 \begin{cvtable}
-\textbf{Research Intern}\par Aug. 2025 -- Present & \textbf{University of Illinois Urbana-Champaign}\newline National Center for Supercomputing Applications\newline {\color{black!60}Advisor: \adoptionlink{https://ece.illinois.edu/about/directory/adjuncts/kindrtnk}{\mentorname{Volodymyr Kindratenko}}}\\
-\end{cvtable}\par\vspace{12pt}
+\textbf{Research Intern}\par Aug. 2025 -- Present & \textbf{University of Illinois Urbana-Champaign}\newline National Center for Supercomputing Applications\newline {\color{black!60}PI: \adoptionlink{https://ece.illinois.edu/about/directory/adjuncts/kindrtnk}{\mentorname{Volodymyr Kindratenko}}}\\
+\end{cvtable}
+\cvbullets{
+\item Co-first authored ThunderAgent \pubref{https://thunderagent.ai/}{4} (ICML 2026 Spotlight); designed its scheduler for agent workloads with highly variable tool-call durations and integrated it into Anyscale SkyRL.
+\item Co-first authored Evolving Infra \pubref{https://inference-rsi.com/}{1} (MLSys 2027, under review); proposed, designed and built the data plane for adaptive compute and memory management; designed part of the control plane.
+}\par\vspace{4pt}
 \begin{cvtable}
-\textbf{Research Intern}\par Aug. 2023 -- Jul. 2025 & \textbf{Zhejiang University}\newline CVNext Lab\newline {\color{black!60}Advisor: \adoptionlink{https://person.zju.edu.cn/en/gaoangwang/}{\mentorname{Gaoang Wang}}}\\
-\end{cvtable}\par
+\textbf{Research Intern}\par Aug. 2023 -- Jul. 2025 & \textbf{Zhejiang University}\newline CVNext Lab\newline {\color{black!60}PI: \adoptionlink{https://person.zju.edu.cn/en/gaoangwang/}{\mentorname{Gaoang Wang}}}\\
+\end{cvtable}
+\cvbullets{
+\item Co-first authored AuroraLong \pubref{https://arxiv.org/abs/2507.02591}{5} (ICCV 2025), the first linear-attention video LLM that unlocks hour-long video understanding on a single consumer GPU, on par with full-attention counterparts.
+\item {\textls[-15]{Studied how allocating more test-time compute to visual tokens improves reasoning in Video-MMLU \pubref{https://enxinsong.com/Video-MMLU-web/}{6}.}\par}
+}\par
 \endgroup
 
-\sepspace
 \section*{Teaching}
-\begingroup\setlength{\parindent}{0pt}
+\newcommand{\teachingentry}[5]{%
 \begin{cvtable}
-\textbf{Teaching Assistant}\par Spring 2025 & {\setlength{\baselineskip}{15.5pt}\textbf{ECE 220 Computer Systems \& Programming}\newline {\small\mbox{Zhejiang University--University of Illinois Urbana-Champaign Institute}}\newline {\color{black!60}Instructor: \adoptionlink{https://ece.illinois.edu/about/directory/faculty/ubhowmik}{\mentorname{Ujjal Kumar Bhowmik}}}\par}\\
-\end{cvtable}\par\vspace{12pt}
-\begin{cvtable}
-\textbf{Teaching Assistant}\par Fall 2024 & {\setlength{\baselineskip}{15.5pt}\textbf{ECE 120 Introduction to Computing}\newline {\small\mbox{Zhejiang University--University of Illinois Urbana-Champaign Institute}}\newline {\color{black!60}Instructor: \adoptionlink{https://ece.illinois.edu/about/directory/faculty/ubhowmik}{\mentorname{Ujjal Kumar Bhowmik}}}\par}\\
-\end{cvtable}\par
-\endgroup
+\textbf{Teaching Assistant}\par #2 & \textbf{#1}\newline {\small #3}\newline {\small\color{black!60}Instructor: \adoptionlink{#5}{\mentorname{#4}}}\\
+\end{cvtable}\par}
+\teachingentry{ECE 220 Computer Systems \& Programming}{Spring 2025}{Zhejiang University--University of Illinois Urbana-Champaign Institute}{Ujjal Kumar Bhowmik}{https://ece.illinois.edu/about/directory/faculty/ubhowmik}
+\vspace{4pt}
+\teachingentry{ECE 120 Introduction to Computing}{Fall 2024}{Zhejiang University--University of Illinois Urbana-Champaign Institute}{Ujjal Kumar Bhowmik}{https://ece.illinois.edu/about/directory/faculty/ubhowmik}
 
 \newpage
 \renewcommand{\adoptionlink}[2]{{\normalsize\mdseries\upshape\textcolor{linkpink}{\href{#1}{\mentorname{#2}}}}}
-\titlespacing*{\section}{0pt}{12pt}{8pt}
-\titlespacing*{\subsection}{0pt}{8pt}{5pt}
+\titlespacing*{\section}{0pt}{16pt}{9pt}
+\titlespacing*{\subsection}{0pt}{10pt}{6pt}
 \section*{Selected Publications}
 The~\eq~sign denotes equal contribution. The~\lead~sign denotes project lead.
 
-\begingroup\fontsize{11}{13}\selectfont
+\begingroup\normalsize
 \subsection*{Preprints}
-\begin{enumerate}[itemsep=8pt,parsep=0pt,topsep=3pt]
+\begin{enumerate}[itemsep=9pt,parsep=0pt,topsep=4pt]
 \paper{https://inference-rsi.com/}{1}{Hao Kang\eq, \weili\eq, Ziyang Li\eq, Zheng Du\eq, Hanchen Li, Tian Xia, Song Bian, Tushar Krishna, Huizi Mao, Ion Stoica, and Song Han}{Evolving Infra: Agent-Adaptive LLM Serving at Scale}{Preprint}{2026}{https://github.com/mit-han-lab/EvolvingInfra}
 \paper{https://flashstates.ai/}{2}{Chenxi Li\eq, \weili\eq\lead, Tianyi Zhang, Jue Wang, Zhongzhu Zhou, and Chenfeng Xu}{FlashStates: Unlocking Flexible Hybrid State Management for Agentic LLM Inference}{Preprint}{2026}{https://github.com/FutureMLS-Lab/FlashStates}
-\paper{https://weilixu.com/QATFactory-web/}{3}{\weili\eq, Jisen Li\eq, Yuqing Jian\eq, Chenxi Li, Zhizhou Sha, Yifan Yu, Qingyang Wu, Chenfeng Xu, Zhongzhu Zhou, Tianyi Zhang, and Ben Athiwaratkun}{\fontsize{10.3}{13}\selectfont\textls[-55]{QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs}}{Preprint}{2026}{https://github.com/QATFactory/QATFactory}
+\paper{https://weilixu.com/QATFactory-web/}{3}{\weili\eq, Jisen Li\eq, Yuqing Jian\eq, Chenxi Li, Zhizhou Sha, Yifan Yu, Qingyang Wu, Chenfeng Xu, Zhongzhu Zhou, Tianyi Zhang, and Ben Athiwaratkun}{QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs}{Preprint}{2026}{https://github.com/QATFactory/QATFactory}
 \end{enumerate}
 
 \subsection*{Peer-Reviewed Papers}
-\begin{enumerate}[itemsep=8pt,parsep=0pt,topsep=3pt]
-\paper{https://thunderagent.ai/}{4}{Hao Kang\eq, Ziyang Li\eq, \weili\eq, Xinyu Yang\eq, Yinfang Chen, Junxiong Wang, Beidi Chen, Tushar Krishna, Chenfeng Xu, and Simran Arora}{ThunderAgent: A Simple, Fast and Program-Aware Agentic Inference System}{International Conference on Machine Learning (ICML), \textbf{\textup{Spotlight}}}{2026}{https://github.com/ThunderAgent-org/ThunderAgent}
+\begin{enumerate}[itemsep=9pt,parsep=0pt,topsep=4pt]
+\paper{https://thunderagent.ai/}{4}{Hao Kang\eq, Ziyang Li\eq, \weili\eq, Xinyu Yang\eq, Yinfang Chen, Junxiong Wang, Beidi Chen, Tushar Krishna, Chenfeng Xu, and Simran Arora}{ThunderAgent: A Simple, Fast and Program-Aware Agentic Inference System}{International Conference on Machine Learning (ICML), \textcolor{black}{\textbf{\textup{Spotlight}}}}{2026}{https://github.com/ThunderAgent-org/ThunderAgent}
 \paper{https://arxiv.org/abs/2507.02591}{5}{\weili\eq, Enxin Song\eq, Wenhao Chai\lead, Xuexiang Wen, Tian Ye, and Gaoang Wang}{Bringing RNNs Back to Efficient Open-Ended Video Understanding}{International Conference on Computer Vision (ICCV)}{2025}{https://github.com/rese1f/aurora}
-\paper{https://enxinsong.com/Video-MMLU-web/}{6}{Enxin Song, Wenhao Chai, \weili, Jianwen Xie, Yuxuan Liu, and Gaoang Wang}{Video-MMLU: A Massive Multi-Discipline Lecture Understanding Benchmark}{International Conference on Computer Vision (ICCV), Knowledge-Intensive Multimodal Reasoning Workshop, \textbf{\textup{Outstanding Paper Award}}}{2025}{https://github.com/Espere-1119-Song/Video-MMLU}
+\paper{https://enxinsong.com/Video-MMLU-web/}{6}{Enxin Song, Wenhao Chai, \weili, Jianwen Xie, Yuxuan Liu, and Gaoang Wang}{Video-MMLU: A Massive Multi-Discipline Lecture Understanding Benchmark}{International Conference on Computer Vision (ICCV), Knowledge-Intensive Multimodal Reasoning Workshop, \textcolor{black}{\textbf{\textup{Outstanding Paper Award}}}}{2025}{https://github.com/Espere-1119-Song/Video-MMLU}
 \end{enumerate}
 
 
@@ -160,20 +160,23 @@ The~\eq~sign denotes equal contribution. The~\lead~sign denotes project lead.
 
 \endgroup
 \section*{Research Adoption and Open Source}
+\noindent My open-source research repositories have earned 1,000+ GitHub stars.\par\vspace{6pt}
 \begingroup
 \renewcommand{\adoptionlink}[2]{\href{#1}{\textcolor{linkpink}{#2}}}
-\begin{tabularx}{\textwidth}{@{}l@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
-\textbf{ThunderAgent}~\repostars{500+} & Adopted by \adoptionlink{https://docs.nvidia.com/dynamo/agents/thunder-agent-program-scheduler}{NVIDIA Dynamo}~\repostars{8.5k+}, \adoptionlink{https://github.com/skyrl-project/SkyRL/blob/main/examples/train/thunder_agent/README.md}{AnyScale~SkyRL}~\repostars{2.5k+} and \adoptionlink{https://github.com/verl-project/verl-recipe/blob/main/dynamo/THUNDERAGENT_VLLM024.md}{ByteDance~verl}~\repostars{24k+}; used in \adoptionlink{https://www.together.ai/blog/thunderagent}{Together~AI}'s production stack.\\[3pt]
-\textbf{FlashStates}~\repostars{400+} & Adopted in \adoptionlink{https://github.com/sgl-project/sglang/pull/50122}{SGLang}~\repostars{39k+}; upstreaming to \adoptionlink{https://github.com/vllm-project/vllm/issues/68762}{vLLM}~\repostars{97k+}.\\[3pt]
+\noindent\begin{tabularx}{\textwidth}{@{}l@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+\textbf{ThunderAgent}~\adoptionlink{https://github.com/ThunderAgent-org/ThunderAgent}{[4]}~\repostars{500+} & Adopted by \adoptionlink{https://docs.nvidia.com/dynamo/agents/thunder-agent-program-scheduler}{NVIDIA Dynamo}~\repostars{8.5k+}, \adoptionlink{https://github.com/skyrl-project/SkyRL/blob/main/examples/train/thunder_agent/README.md}{Anyscale~SkyRL}~\repostars{2.5k+} and \adoptionlink{https://github.com/verl-project/verl-recipe/blob/main/dynamo/THUNDERAGENT_VLLM024.md}{ByteDance~verl}~\repostars{24k+}; used in \adoptionlink{https://www.together.ai/blog/thunderagent}{Together~AI}'s \adoptionlink{https://www.together.ai/blog/ai-native-conf-research-and-product-announcements}{production stack}.\\[3pt]
+\textbf{FlashStates}~\adoptionlink{https://github.com/FutureMLS-Lab/FlashStates}{[2]}~\repostars{400+} & Adopted in \adoptionlink{https://github.com/sgl-project/sglang/pull/50122}{SGLang}~\repostars{39k+}; upstreaming to \adoptionlink{https://github.com/vllm-project/vllm/issues/68762}{vLLM}~\repostars{97k+}.\\[3pt]
+\textbf{Evolving Infra}~\adoptionlink{https://github.com/mit-han-lab/EvolvingInfra}{[1]}~\repostars{200+} & Control plane adopted by researchers at Together AI and Meta.\\[3pt]
 \textbf{NVIDIA cuTile}~\repostars{2.2k+} & Contributed \adoptionlink{https://github.com/NVIDIA/TileGym/pull/46}{SwiGLU}, \adoptionlink{https://github.com/NVIDIA/TileGym/pull/49}{FlashAttention}, and \adoptionlink{https://github.com/NVIDIA/TileGym/pull/91}{DSA} kernels in cuTile DSL.
 \end{tabularx}
 \endgroup
 \section*{Honors and Awards}
 \begin{tabularx}{\textwidth}{@{}Xr@{}}
+\textbf{Spotlight Paper}, International Conference on Machine Learning (ICML) & 2026\\[2pt]
 \multicolumn{2}{@{}l@{}}{\makebox[\textwidth][l]{\textbf{Outstanding Paper Award}, ICCV Knowledge-Intensive Multimodal Reasoning Workshop\hfill 2025}}\\[2pt]
 \textbf{ICCV Broadening Participation Award} (\$1,500) & 2025\\[2pt]
-\textbf{Dean's List}, University of Illinois Urbana-Champaign & Fall 2023--Spring 2026\\[2pt]
-\textbf{Zhejiang University Scholarship} (\textyen10,000 annually) & 2024, 2025, 2026\\
+\textbf{Dean's List}, University of Illinois Urbana-Champaign & 2024, 2025, 2026\\[2pt]
+\textbf{Zhejiang University Scholarship} (\textyen10,000 annually) & 2024, 2025, 2026\\[2pt]
 \textbf{Undergraduate Rhetoric Essay Contest Winner}, UIUC & Spring 2024\\
 \end{tabularx}
 \end{document}
