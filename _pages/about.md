@@ -25,7 +25,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-**I am seeking Ph.D. opportunities in machine learning systems (MLSys) starting in Fall 2027.** <br>
+**I am seeking Ph.D. opportunities in ML systems starting in Fall 2027.** <br>
 Check out my CV <a href="./assets/pdf/weili_resume.pdf">here</a>
 
 I am a senior undergraduate in Computer Engineering, currently pursuing a dual degree from <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a> and <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>.
