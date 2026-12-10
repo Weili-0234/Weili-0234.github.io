@@ -30,11 +30,11 @@ Check out my CV <a href="./assets/pdf/weili_resume.pdf">here</a>
 
 I am a senior undergraduate in Computer Engineering, currently pursuing a dual degree from <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a> and <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>.
 
-I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on LLM inference infrastructure for agentic workloads.
+I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on efficient and scalable agentic systems.
 
 My research began in **efficient ML** and has since expanded to **agentic systems**.
 
-My research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies abstractions for agentic LLM inference scheduling. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) investigates how hybrid attention architectures reshape memory management in agentic inference systems.
+My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies abstractions for agentic LLM inference scheduling. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) investigates how hybrid attention architectures reshape memory management in agentic inference systems.
 
 <!-- TODO: state my research interests -->
 

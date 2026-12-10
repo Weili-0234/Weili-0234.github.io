@@ -2,7 +2,7 @@
 ---
 <div class="row">
   {% if site.enable_publication_thumbnails %}
-    <div class="col col-sm-2 abbr">
+    <div class="col col-sm-3 publication-thumbnail abbr">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
           {% assign venue_style = null %}
@@ -27,25 +27,26 @@
       {% endif %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
-          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+          {% assign entry_path = entry.preview %}
         {% else %}
-          {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
-          {%
-            include figure.liquid
-            loading="eager"
-            path=entry_path
-            sizes = "200px"
-            class="preview z-depth-1 rounded"
-            zoomable=true
-            alt=entry.preview
-          %}
+          {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' | relative_url %}
         {% endif %}
+        <a class="publication-preview-frame{% if entry.key == 'kang2026evolvinginfra' %} publication-preview-evolving{% endif %}" href="{{ entry_path }}" target="_blank" rel="noopener" aria-label="View complete figure for {{ entry.title | escape }}">
+          {% if entry.key == 'li2026flashstates' %}
+            <span class="flashstates-comparison" role="img" aria-label="vLLM and FlashStates checkpoint placement comparison">
+              <span class="flashstates-panel flashstates-panel-top"><img src="{{ entry_path }}" alt="" loading="eager"></span>
+              <span class="flashstates-panel flashstates-panel-bottom"><img src="{{ entry_path }}" alt="" loading="eager"></span>
+            </span>
+          {% else %}
+            <img class="preview" src="{{ entry_path }}" alt="{{ entry.title | escape }} preview" loading="eager">
+          {% endif %}
+        </a>
       {% endif %}
     </div>
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-9{% else %}col-sm-10{% endif %}">
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
@@ -155,12 +156,11 @@
       {% capture entrytype %}{% endcapture %}
     {% endif %}
     {% assign hide_year = entry.hide_year | downcase %}
-    {% assign entrymonth = entry.month | default: '' | strip %}
     {% assign entryyear = '' %}
     {% if entry.year and hide_year != 'true' %}
       {% assign entryyear = entry.year | append: '' %}
     {% endif %}
-    {% capture entrydate %}{% if entrymonth != '' %}{{ entrymonth | capitalize }}{% endif %}{% if entrymonth != '' and entryyear != '' %} {% endif %}{% if entryyear != '' %}{{ entryyear }}{% endif %}{% endcapture %}
+    {% assign entrydate = entryyear %}
     {% if entry.location %}
       {% capture entrytype %}{{ entrytype }}{{ ", " }}{{ entry.location }}{% endcapture %}
     {% endif -%}
