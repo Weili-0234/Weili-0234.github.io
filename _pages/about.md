@@ -25,16 +25,20 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-**I am seeking Ph.D. opportunities in machine learning systems (MLSys) starting in Fall 2027.** <br>
+**I am seeking Ph.D. opportunities in ML systems starting in Fall 2027.** <br>
 Check out my CV <a href="./assets/pdf/weili_resume.pdf">here</a>
 
 I am a senior undergraduate in Computer Engineering, currently pursuing a dual degree from <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a> and <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>.
 
-I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on LLM inference infrastructure for agentic workloads.
+I was a Research Intern at [Together AI](https://www.together.ai/), advised by [Simran Arora](https://arorasimran.com/) and [Chenfeng Xu](https://www.chenfengx.com/), working on efficient and scalable agentic systems.
 
-My research began in **efficient ML** and has since expanded to **agentic systems**.
+I started research in **efficient foundation models** and have expanded to **agentic systems**.
 
-My research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies abstractions for agentic LLM inference scheduling. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) investigates how hybrid attention architectures reshape memory management in agentic inference systems.
+My recent research on **agentic systems** began with [ThunderAgent](https://thunderagent.ai/), which studies the system abstraction for agentic workflows. Building on this perspective, [Evolving Infra](https://inference-rsi.com/) explores adaptive compute infrastructure for dynamic agent workloads, while [FlashStates](https://flashstates.ai/) rethinks memory management for diverse model architectures.
+
+I also enjoyed understanding how compute and memory shape the quality-efficiency tradeoff in **foundation models** through model architectures in [AuroraLong](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf), training recipes in [QATFactory](https://github.com/QATFactory/QATFactory), and inference-time scaling in [Video-MMLU](https://enxinsong.com/Video-MMLU-web/).
+
+I envision systems built for, and optimized by AI agents that autonomously navigate such system design tradeoffs and discover optimizations that push the Pareto frontier outward in such tradeoffs.
 
 <!-- TODO: state my research interests -->
 

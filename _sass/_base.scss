@@ -737,6 +737,45 @@ footer.sticky-bottom {
       .preview {
       }
 
+      // Keep publication figures inside a uniform thumbnail viewport.
+      .publication-preview-frame {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        aspect-ratio: 1.8 / 1;
+        overflow: hidden;
+        border-radius: 4px;
+        background: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16);
+      }
+
+      .publication-preview-frame .preview {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .publication-preview-evolving .preview {
+        height: auto;
+        aspect-ratio: 2.65 / 1;
+        object-fit: cover;
+        object-position: left center;
+      }
+
+      .flashstates-comparison { display: block; width: 100%; }
+      .flashstates-panel {
+        display: block;
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1250 / 350;
+        overflow: hidden;
+      }
+      .flashstates-panel img { position: absolute; left: 0; width: 100%; height: auto; }
+      .flashstates-panel-top img { top: 0; }
+      .flashstates-panel-bottom img { bottom: 0; }
+
       .abbr {
         margin-bottom: 0.5rem;
 
